@@ -1,37 +1,46 @@
-# Hi there, I'm Emmanuel 👋
+# Abiodun Ayo-Bali
 
-I'm a geoscientist with strong interest in ML/AI engineer, passionate about applying machine learning to solve pressing environmental and geological challenges. With a background in Geologic systems, I bring deep domain knowledge and a data‑driven mindset to the intersection of Earth science and artificial intelligence.
+Geoscientist (Ph.D. candidate, University of Pittsburgh) who builds data pipelines, APIs, and machine learning models,
+mostly for environmental and earth-science data. Before graduate school I spent two years as a GIS mapper at an
+electricity utility.
 
-🌍 **From field observations to data insights** – I've spent over 10 years analyzing complex Earth systems, and now I'm building models that predict, classify, and uncover patterns in geospatial and environmental data.
+## Featured projects
 
-🔭 **Currently working on:**  
-- Building end‑to‑end ML projects that combine satellite imagery, sensor data, and public datasets.  
-- Deepening my expertise in computer vision, time series forecasting, and MLOps.
+**[HydroGeoChem Explorer](https://github.com/Wallostonite/hydrogeochem)**
+Water-chemistry modeling service built on USGS Water Data for the Nation. FastAPI, Celery workers on Redis,
+PostgreSQL, and a Streamlit client, all in Docker Compose. PHREEQC runs in isolated worker processes because the C
+library is not thread-safe, and every result stores the thermodynamic database's SHA-256 so it can be reproduced.
+CI runs ruff, mypy, pytest, and a Docker build.
 
-🌱 **Learning:**  
-- Advanced deep learning with TensorFlow / PyTorch  
-- Model deployment with Docker, FastAPI, and cloud platforms (AWS/GCP)  
-- Best practices in ML engineering and reproducible research
+**[Manufacturing ETL pipeline](https://github.com/Wallostonite/manufacturing-etl-project)**
+Configuration-driven extract, profile, validate, transform, and load stages with YAML schemas, idempotent output, and
+baseline statistics for drift detection. 51 tests and GitHub Actions CI. Same design in the
+[healthcare](https://github.com/Wallostonite/healthcare-etl-project) and
+[e-commerce](https://github.com/Wallostonite/ecommerce-etl-project) pipelines.
 
-💞️ **Looking to collaborate on:**  
-- Open‑source projects in climate tech, geospatial AI, or environmental monitoring  
-- Any project that uses data to protect our planet
+**[USGS earthquake pipeline](https://github.com/Wallostonite/usgs-data-pipeline)**
+Object-oriented ETL from the USGS Earthquake API into PostgreSQL: retry with backoff, idempotent upserts, Slack
+alerts on failure, scheduled runs in a non-root Docker container, and a Metabase dashboard.
 
-📫 **How to reach me:**  
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)  
-- Email: abiodun.ayobalies@gmail.com  
-- Personal website/portfolio: [yourwebsite.com](https://yourwebsite.com)
+**[Clairton Coke Works emissions dashboard](https://github.com/Wallostonite/clairton-dashboard)**
+EPA Toxics Release Inventory data for one plant, 1988 to 2024, behind a validation gate and atomic writes, with a
+Streamlit front end and a pytest suite.
 
-⚡ **Fun fact:** I once [something interesting from your field] – and now I use code to understand the Earth even better!
+**[FanPass](https://fifa-2026-app.vercel.app)**
+FIFA World Cup 2026 companion app on web and mobile (Expo), sharing one TypeScript core.
 
----
+## Research
 
-### 🛠️ Languages & Tools  
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Scikit‑learn](https://img.shields.io/badge/-ScikitLearn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=MySQL&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+Landslide susceptibility modeling over 1.44 million map cells in southwestern Pennsylvania (LightGBM, spatial
+cross-validation), legacy metal contamination in sediment cores, and road-salt effects on clay-rich slopes.
+Six peer-reviewed papers.
+
+## Tools
+
+Python, SQL, R, TypeScript · PostgreSQL, Redis, Celery, FastAPI · pandas, scikit-learn, LightGBM, PyTorch ·
+Docker, GitHub Actions, pytest · React, Expo · ArcGIS Pro, QGIS, geopandas, rasterio
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ayobali-abiodun) · [Website](https://geobalies2019.github.io/) ·
+abiodun.ayobalies@gmail.com
